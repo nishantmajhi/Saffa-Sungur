@@ -1,0 +1,13 @@
+# The Pages workflow stages the site here
+_site/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets, should any ever be added
+.env
+.env.*
